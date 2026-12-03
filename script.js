@@ -3,11 +3,11 @@
  */
 //create a description for each button
 const workinfo = {
-  Research & Development:
+  "Research & Development":
     "I consider my skill set a service toolkit to contribute to projects and build on existing solutions. They include technical skills like Python, data analysis, and genomic data interpretation, and non-technical skills like problem-solving and developing solutions from first principles. I've had the privilege to serve by participating in BioHackathons, contributing to open-source projects, and developing open-source software.",
-  Writing & Documentation:
+  "Writing & Documentation":
     "I write to make knowledge accessible and technology easier to use. I enjoy making complex research engaging and giving structure and flow to the delivery of information, so that fewer people feel alienated from such concepts. I do this through plain language writing for non-specialist audiences, software documentation for biomedical software, and educational content on websites and social media platforms.",
-  Education & Community:
+  "Education & Community":
     "Similar to writing, but equally about sharing opportunities as it is about sharing knowledge. Through technical training, mentoring, science outreach and community volunteering, I help people develop skills, discover opportunities and connect with others. It's a sweet challenge for my introverted brain, and I like knowing that I'm actively contributing to a community I identify with as opposed to being a passive member.",
 };
 
